@@ -1,4 +1,4 @@
-Opening and relaunching with PlaskLauncher is tedious so [add a Build System](http://www.sublimetext.com/docs/build)
+Opening and relaunching with PlaskLauncher is tedious so [add a Build System](http://www.sublimetext.com/docs/build).
 
 Now you can select `Plask` from `Tools -> Build System -> Plask` and use `Cmd+B` to open currently edited JS file in Plask.
 
@@ -16,7 +16,7 @@ Runs currently open `.js` file in Plask
 
 ## Run Plask Project
 
-Searchers current directory for `main.js` and runs is in Plask. If not found it goes recursively up until root of the file system.
+Searchers current directory for `main.js` and runs it in Plask. If not found it goes recursively up until root of the file system.
 
 `PlaskProject.sublime-build`
 ```json
